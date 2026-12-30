@@ -30,25 +30,15 @@ Upstream: https://github.com/doitsujin/dxvk
 
 ## 包结构
 
-以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。
+以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。表格中的 `<br>` 表示换行。
 
 | 适用版本 | 目录与文件 |
 | --- | --- |
-| 1.11.0.99, 2.6.1-HDR-async, 2.6.2-HDR-v0.3.3, 2.7, 3.2.1-mod-gplasync, 3.2.1 | 根目录: `system32`, `syswow64`  
-`system32`: `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `dxgi.dll`  
-`syswow64`: `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `dxgi.dll` |
-| 0.40.1, 1.10.3, 1.5.5, 1.6.1 | 根目录: `system32`, `syswow64`  
-`system32`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d9.dll`, `dxgi.dll`  
-`syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d9.dll`, `dxgi.dll` |
-| 0.96 | 根目录: `system32`, `syswow64`  
-`system32`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `dxgi.dll`  
-`syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `dxgi.dll` |
-| 1.12.0 | 根目录: `system32`, `syswow64`  
-`system32`: `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`  
-`syswow64`: `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll` |
-| 2.2.116-dev, 2.3.1 | 根目录: `system32`, `syswow64`  
-`system32`: `d3d10core.dll`, `d3d11.dll`, `d3d9.dll`, `dxgi.dll`  
-`syswow64`: `d3d10core.dll`, `d3d11.dll`, `d3d9.dll`, `dxgi.dll` |
+| 1.11.0.99, 2.6.1-HDR-async, 2.6.2-HDR-v0.3.3, 2.7, 3.2.1, 3.2.1-mod-gplasync | `system32`: `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `dxgi.dll`<br>`syswow64`: `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `dxgi.dll` |
+| 0.40.1, 1.5.5, 1.6.1, 1.10.3 | `system32`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d9.dll`, `dxgi.dll`<br>`syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d9.dll`, `dxgi.dll` |
+| 0.96 | `system32`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `dxgi.dll`<br>`syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `dxgi.dll` |
+| 1.12.0 | `system32`: `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`<br>`syswow64`: `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll` |
+| 2.2.116-dev, 2.3.1 | `system32`: `d3d10core.dll`, `d3d11.dll`, `d3d9.dll`, `dxgi.dll`<br>`syswow64`: `d3d10core.dll`, `d3d11.dll`, `d3d9.dll`, `dxgi.dll` |
 
 ## 上游与后续更新
 
