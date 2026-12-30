@@ -11,6 +11,8 @@ Upstream: https://github.com/doitsujin/dxvk
 
 这些是预编译输出包，不含源码、补丁或构建脚本。上传后以 Release 资产保存，不进入 Git 文件树。
 
+目标环境：**FoxOS glibc 版**（不是 bionic）。
+
 | 文件 | 版本 | 大小（字节） | SHA-256 |
 | --- | --- | ---: | --- |
 | [dxvk-0.40.1.tar.gz](https://github.com/Foxos-v2/Foxos-dxvk/releases/download/dxvk-packages/dxvk-0.40.1.tar.gz) | 0.40.1 | 7,495,574 | `ee21d7c8a717732949f9388f7af9df0cdd9e34d61908491d619f667d98424991` |
